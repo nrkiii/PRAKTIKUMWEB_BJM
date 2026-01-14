@@ -52,6 +52,22 @@
                     <i class="fas fa-fw fa-list"></i>
                     <span>Data Barang</span></a>
             </li>
+<<<<<<< HEAD
+=======
+            </li>
+            <li class="nav-item active">
+                <a class="nav-link" href="/admin/barang-masuk">
+                    <i class="fas fa-fw fa-arrow-down text-success"></i>
+                    <span>Barang Masuk</span></a>
+            </li>
+
+            <li class="nav-item active">
+                <a class="nav-link" href="/admin/barang-keluar">
+                    <i class="fas fa-fw fa-box-open"></i>
+                    <span>Barang Keluar</span></a>
+            </li>
+            
+>>>>>>> c1298ca (Menambahkan folder inventaris)
             <li class="nav-item active">
                 <a class="nav-link" href="/admin/laporan">
                     <i class="fas fa-fw fa-file"></i>

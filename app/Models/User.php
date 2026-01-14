@@ -20,12 +20,15 @@ class User extends Authenticatable
     protected $table = 'user';
     protected $guarded = ['id'];
 
+<<<<<<< HEAD
 
     /**
      * The attributes that are mass assignable.
      *
      * @var array<int, string>
      */
+=======
+>>>>>>> c1298ca (Menambahkan folder inventaris)
     protected $fillable = [
         'name',
         'email',

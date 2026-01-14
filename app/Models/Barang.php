@@ -10,6 +10,10 @@ class Barang extends Model
     use HasFactory;
 
     protected $table = 'barang';
+<<<<<<< HEAD
     protected $guarded = ['id'];        
+=======
+    protected $guarded = ['id'];
+>>>>>>> c1298ca (Menambahkan folder inventaris)
     public $timestamps = false;
 }
